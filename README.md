@@ -1,16 +1,43 @@
-## Hi there 👋
+# 👋 Hi, I'm Dat Van
 
-<!--
-**vandat2614/vandat2614** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 AI / Machine Learning Engineer
+💡 Interested in LLM, Reinforcement Learning, and Computer Vision
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 About Me
+
+* Working with Python, PyTorch
+* Building AI systems (LLM, RL environments)
+* Interested in scalable ML systems
+
+---
+
+## 🛠️ Tech Stack
+
+* **Languages:** Python
+* **Frameworks:** PyTorch, Flask
+* **Tools:** Git, Docker, Linux
+
+---
+
+## 🚀 Projects
+
+* ✈️ EasyFlight – Conversational AI Flight Assistant
+* 🎮 Minesweeper RL Environment (Gym + Pygame)
+* 🌐 YouTube Subtitle Translator
+
+---
+
+## 📊 GitHub Stats
+
+![stats](https://github-readme-stats.vercel.app/api?username=vandat2614\&show_icons=true)
+
+![top-langs](https://github-readme-stats.vercel.app/api/top-langs/?username=vandat2614\&layout=compact)
+
+---
+
+## 🔗 Contact
+
+* Email: [your@email.com](mailto:your@email.com)
+* GitHub: https://github.com/YOUR_USERNAME
