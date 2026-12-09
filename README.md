@@ -69,13 +69,3 @@ Computer Science graduate from **University of Information Technology (UIT — V
 ![Gemini](https://img.shields.io/badge/Gemini_API-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
 ![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-
----
-
-### Certifications
-
-- **DevOps for Freshers** — Sep 2026
-- **Microsoft Certified: Fabric Data Engineer Associate** — Jul 2026
-- **Functions, Tools and Agents with LangChain** — May 2025
-- **LangChain for LLM Application Development** — Apr 2025
-- **Prompt Engineering for Developers** — Dec 2024
